@@ -3,6 +3,10 @@
     "name": "tms-driver-app",
     "slug": "tms-driver-app",
     "version": "1.0.0",
+
+    "plugins": [
+      "expo-notifications"
+    ],
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -15,12 +19,16 @@
       "supportsTablet": true
     },
     "android": {
+        "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.vaishnaviarun.tmsdriverapp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
